@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Loan_status/mlruns/574766458866121880/fec7d0aa6eeb48cbbbb12a625d8efca0/artifacts
+end_time: 1760651897511
+entry_point_name: ''
+experiment_id: '574766458866121880'
+lifecycle_stage: active
+run_id: fec7d0aa6eeb48cbbbb12a625d8efca0
+run_name: dashing-shrike-953
+run_uuid: fec7d0aa6eeb48cbbbb12a625d8efca0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760651886073
+status: 3
+tags: []
+user_id: Asus

@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Loan_status/mlruns/416333456889328244/0794a501925b4437bb77aab4a3dae98c/artifacts
+deleted_time: 1760651631441
+end_time: 1760560995490
+entry_point_name: ''
+experiment_id: '416333456889328244'
+lifecycle_stage: deleted
+run_id: 0794a501925b4437bb77aab4a3dae98c
+run_name: gregarious-mouse-242
+run_uuid: 0794a501925b4437bb77aab4a3dae98c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760560985043
+status: 3
+tags: []
+user_id: Asus

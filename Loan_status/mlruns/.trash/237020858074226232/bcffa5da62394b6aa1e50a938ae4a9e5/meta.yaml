@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/mlruns/237020858074226232/bcffa5da62394b6aa1e50a938ae4a9e5/artifacts
+deleted_time: 1760561191228
+end_time: 1759864030048
+entry_point_name: ''
+experiment_id: '237020858074226232'
+lifecycle_stage: deleted
+run_id: bcffa5da62394b6aa1e50a938ae4a9e5
+run_name: learned-crow-470
+run_uuid: bcffa5da62394b6aa1e50a938ae4a9e5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759864017630
+status: 3
+tags: []
+user_id: Asus

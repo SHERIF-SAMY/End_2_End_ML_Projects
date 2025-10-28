@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Cancer_patients/mlruns/689551250550239592/b285551fbdb44c669f7255cf150fa072/artifacts
+end_time: 1759871283812
+entry_point_name: ''
+experiment_id: '689551250550239592'
+lifecycle_stage: active
+run_id: b285551fbdb44c669f7255cf150fa072
+run_name: glamorous-tern-471
+run_uuid: b285551fbdb44c669f7255cf150fa072
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759871275661
+status: 3
+tags: []
+user_id: Asus

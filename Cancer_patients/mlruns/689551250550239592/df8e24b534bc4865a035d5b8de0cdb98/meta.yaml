@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Cancer_patients/mlruns/689551250550239592/df8e24b534bc4865a035d5b8de0cdb98/artifacts
+deleted_time: 1759871325399
+end_time: 1759871023769
+entry_point_name: ''
+experiment_id: '689551250550239592'
+lifecycle_stage: deleted
+run_id: df8e24b534bc4865a035d5b8de0cdb98
+run_name: puzzled-swan-378
+run_uuid: df8e24b534bc4865a035d5b8de0cdb98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759871023473
+status: 4
+tags: []
+user_id: Asus

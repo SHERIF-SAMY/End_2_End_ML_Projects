@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Cancer_patients/mlruns/689551250550239592/b051b1cf6271414eb92145c02f4111de/artifacts
+end_time: 1759871370522
+entry_point_name: ''
+experiment_id: '689551250550239592'
+lifecycle_stage: active
+run_id: b051b1cf6271414eb92145c02f4111de
+run_name: able-ant-712
+run_uuid: b051b1cf6271414eb92145c02f4111de
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759871363755
+status: 4
+tags: []
+user_id: Asus

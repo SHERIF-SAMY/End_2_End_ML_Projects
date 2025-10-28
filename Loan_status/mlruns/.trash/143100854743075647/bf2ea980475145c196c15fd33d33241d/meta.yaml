@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/mlruns/143100854743075647/bf2ea980475145c196c15fd33d33241d/artifacts
+deleted_time: 1760561202234
+end_time: 1760561067307
+entry_point_name: ''
+experiment_id: '143100854743075647'
+lifecycle_stage: deleted
+run_id: bf2ea980475145c196c15fd33d33241d
+run_name: nimble-wasp-776
+run_uuid: bf2ea980475145c196c15fd33d33241d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760561057700
+status: 3
+tags: []
+user_id: Asus

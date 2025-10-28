@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/mlruns/143100854743075647/b51e259df8104b8cbd23b97a6c5cebbf/artifacts
+deleted_time: 1760561202234
+end_time: 1759838850650
+entry_point_name: ''
+experiment_id: '143100854743075647'
+lifecycle_stage: deleted
+run_id: b51e259df8104b8cbd23b97a6c5cebbf
+run_name: dapper-dove-716
+run_uuid: b51e259df8104b8cbd23b97a6c5cebbf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759838840960
+status: 3
+tags: []
+user_id: Asus

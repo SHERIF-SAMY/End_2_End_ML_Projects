@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Loan_status/mlruns/574766458866121880/f3c49276486947c3b04d45b929debe94/artifacts
+end_time: 1760652001574
+entry_point_name: ''
+experiment_id: '574766458866121880'
+lifecycle_stage: active
+run_id: f3c49276486947c3b04d45b929debe94
+run_name: adventurous-mink-730
+run_uuid: f3c49276486947c3b04d45b929debe94
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760651991115
+status: 3
+tags: []
+user_id: Asus

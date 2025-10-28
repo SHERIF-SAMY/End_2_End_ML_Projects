@@ -1,0 +1,21 @@
+artifact_path: DecisionTreeClassifier/DecisionTree_without_imbalance
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.2.2
+mlflow_version: 2.22.0
+model_size_bytes: 7874
+model_uuid: fc72f5ebdcb547d595e5f1e582d99d31
+prompts: null
+run_id: 0794a501925b4437bb77aab4a3dae98c
+utc_time_created: '2025-10-15 20:43:05.153747'

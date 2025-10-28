@@ -1,0 +1,41 @@
+artifact_path: DecisionTreeClassifier/DecisionTree_without_imbalance
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.2.2
+is_signature_from_type_hint: false
+mlflow_version: 2.22.0
+model_size_bytes: 117746
+model_uuid: 13e63b3a97514370a1a6ac9c59730249
+prompts: null
+run_id: cac9691b7a794ef89f21a73e3ecbc6ad
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "Age", "required": true}, {"type": "long", "name":
+    "Gender", "required": true}, {"type": "integer", "name": "Country_Region", "required":
+    true}, {"type": "long", "name": "Year", "required": true}, {"type": "double",
+    "name": "Genetic_Risk", "required": true}, {"type": "double", "name": "Air_Pollution",
+    "required": true}, {"type": "double", "name": "Alcohol_Use", "required": true},
+    {"type": "double", "name": "Smoking", "required": true}, {"type": "double", "name":
+    "Obesity_Level", "required": true}, {"type": "integer", "name": "Cancer_Type",
+    "required": true}, {"type": "long", "name": "Cancer_Stage", "required": true},
+    {"type": "double", "name": "Treatment_Cost_USD", "required": true}, {"type": "double",
+    "name": "Survival_Years", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-07 21:06:28.364762'

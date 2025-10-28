@@ -1,0 +1,15 @@
+scikit-learn
+sklearn-features==0.0.2
+imblearn
+matplotlib
+seaborn
+mlflow==2.22.0
+
+numpy
+scipy
+pandas
+fastapi
+uvicorn
+gunicorn==19.9.0
+# uvloop
+httptools

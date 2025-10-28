@@ -1,0 +1,21 @@
+artifact_path: LogisticRegression/without-imbalance
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 2.22.0
+model_size_bytes: 1094
+model_uuid: 44c4eefb09b9438696c8cbba3d7698c7
+prompts: null
+run_id: f3c49276486947c3b04d45b929debe94
+utc_time_created: '2025-10-16 21:59:51.240646'

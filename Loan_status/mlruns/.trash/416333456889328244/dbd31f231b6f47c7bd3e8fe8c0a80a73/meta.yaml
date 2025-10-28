@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Loan_status/mlruns/416333456889328244/dbd31f231b6f47c7bd3e8fe8c0a80a73/artifacts
+deleted_time: 1760651631441
+end_time: 1760561163977
+entry_point_name: ''
+experiment_id: '416333456889328244'
+lifecycle_stage: deleted
+run_id: dbd31f231b6f47c7bd3e8fe8c0a80a73
+run_name: calm-shoat-239
+run_uuid: dbd31f231b6f47c7bd3e8fe8c0a80a73
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760561154653
+status: 3
+tags: []
+user_id: Asus

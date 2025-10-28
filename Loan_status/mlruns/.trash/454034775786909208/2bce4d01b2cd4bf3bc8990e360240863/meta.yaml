@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/mlruns/454034775786909208/2bce4d01b2cd4bf3bc8990e360240863/artifacts
+deleted_time: 1759839667878
+end_time: 1759839296368
+entry_point_name: ''
+experiment_id: '454034775786909208'
+lifecycle_stage: deleted
+run_id: 2bce4d01b2cd4bf3bc8990e360240863
+run_name: masked-ray-460
+run_uuid: 2bce4d01b2cd4bf3bc8990e360240863
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759839296304
+status: 4
+tags: []
+user_id: Asus

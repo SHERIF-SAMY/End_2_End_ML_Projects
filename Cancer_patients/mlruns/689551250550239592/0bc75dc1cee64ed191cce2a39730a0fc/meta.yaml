@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Cancer_patients/mlruns/689551250550239592/0bc75dc1cee64ed191cce2a39730a0fc/artifacts
+end_time: 1759868971277
+entry_point_name: ''
+experiment_id: '689551250550239592'
+lifecycle_stage: active
+run_id: 0bc75dc1cee64ed191cce2a39730a0fc
+run_name: magnificent-auk-556
+run_uuid: 0bc75dc1cee64ed191cce2a39730a0fc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759868955538
+status: 3
+tags: []
+user_id: Asus

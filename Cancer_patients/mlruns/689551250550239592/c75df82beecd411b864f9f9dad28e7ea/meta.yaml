@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/End_2_End_project/Cancer_patients/mlruns/689551250550239592/c75df82beecd411b864f9f9dad28e7ea/artifacts
+end_time: 1759871466297
+entry_point_name: ''
+experiment_id: '689551250550239592'
+lifecycle_stage: active
+run_id: c75df82beecd411b864f9f9dad28e7ea
+run_name: bright-dog-767
+run_uuid: c75df82beecd411b864f9f9dad28e7ea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759871450278
+status: 3
+tags: []
+user_id: Asus

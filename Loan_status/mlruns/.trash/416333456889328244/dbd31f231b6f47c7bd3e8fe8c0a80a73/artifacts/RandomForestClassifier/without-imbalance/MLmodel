@@ -1,0 +1,21 @@
+artifact_path: RandomForestClassifier/without-imbalance
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.2.2
+mlflow_version: 2.22.0
+model_size_bytes: 1190781
+model_uuid: 1a5f5bc51f034457b1701febacd4e655
+prompts: null
+run_id: dbd31f231b6f47c7bd3e8fe8c0a80a73
+utc_time_created: '2025-10-15 20:45:55.182242'
