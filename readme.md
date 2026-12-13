@@ -1,6 +1,6 @@
 # 🧠 End-to-End Machine Learning Projects
 
-This repository contains **two complete ML pipelines** developed by **ENG/Mohamed Ramadan**, showcasing real-world deployment using **FastAPI**, **MLflow**, and **Docker**.
+This repository contains **two complete ML pipelines** developed by **Sherif Samy** under the supervision of **Eng. Mohamed Ramadan**, showcasing real-world deployment using **FastAPI**, **MLflow**, and **Docker**.
 
 Projects:
 1. 🧬 [Cancer Patients Prediction](#-cancer-patients-prediction)
